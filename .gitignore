@@ -1,0 +1,24 @@
+# Compiled binaries & build artifacts (C++ / C++Builder 6)
+*.exe
+*.obj
+*.o
+*.out
+*.tds
+*.ilc
+*.ild
+*.ilf
+*.ils
+*.res
+*.~*
+*.csm
+*.dsk
+
+# Model binaries & raw reports
+*.model
+*.pkl
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
